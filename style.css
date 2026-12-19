@@ -1,0 +1,38 @@
+body {
+  --paper: #fbfbfe;
+  --ink: #121123;
+  --muted: #595970;
+  --line: #d9dae4;
+  --accent: #6038eb;
+  --contrast: white;
+  --title: "Manrope Variable", sans-serif;
+  --radius: 17px;
+  --pill: 30px;
+}
+.techpulse .hero:after {
+  background:
+    linear-gradient(90deg, #211709ef, #24190383 52%, transparent 95%),
+    linear-gradient(0deg, #27190270, transparent);
+}
+.techpulse .hero img {
+  object-position: 35% center;
+}
+.techpulse .copy small {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: 5px;
+  background: #6038eb;
+}
+.techpulse .copy .primary {
+  background: white;
+  color: #181528;
+}
+.techpulse .rail h2:before {
+  content: "";
+  display: inline-block;
+  background: var(--accent);
+  height: 23px;
+  width: 6px;
+  border-radius: 4px;
+  margin-right: 12px;
+}
